@@ -15,7 +15,7 @@ namespace Dsw2026Ej8
 
             copiaProducto.SetDescription("Nueva descripción");
 
-            return $"{originalValue} - {copia} - {producto.GetDescription()}";
+            return $"{originalValue}-{copia}-{producto.GetDescription()}";
         }
     }
 }

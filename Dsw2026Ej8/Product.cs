@@ -2,20 +2,21 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace DSW2026_Ej08
+namespace Dsw2026Ej8
 {
-    public class Product
+    internal class Product
     {
         private string _description;
 
         public void SetDescription(string desc)
         {
-            description = desc;
+            _description = desc;
         }
 
         public string GetDescription()
         {
-            return description;
+            return _description;
         }
+
     }
 }
